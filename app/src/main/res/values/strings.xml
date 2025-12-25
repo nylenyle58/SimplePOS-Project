@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SimplePOS</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_continue">Sign in to continue</string>
+    <string name="create_account">Create Account</string>
+    <string name="join_today">Join SimplePOS today</string>
+</resources>
